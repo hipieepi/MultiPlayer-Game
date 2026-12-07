@@ -7,32 +7,16 @@
 			"subLayers": [],
 			"instances": [
 				{
-					"type": "Text",
+					"type": "Sprite",
 					"properties": {
-						"text": "NAMA GAME",
-						"enable-bbcode": true,
-						"font": "LilitaOne-Regular",
-						"size": 110,
-						"line-height": 0,
-						"bold": false,
-						"italic": false,
-						"color": [
-							0.011764705882352941,
-							0.00784313725490196,
-							0.00784313725490196,
-							1
-						],
-						"horizontal-alignment": "left",
-						"vertical-alignment": "top",
-						"wrapping": "word",
-						"text-direction": "ltr",
-						"icon-set": -1,
 						"initially-visible": true,
-						"origin": "top-left",
-						"read-aloud": false
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
 					},
-					"uid": 9,
-					"sid": 366913759500503,
+					"uid": 2,
+					"sid": 567481513969506,
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
@@ -40,12 +24,12 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 536,
-						"y": 121,
-						"width": 849.0522171392696,
-						"height": 196.6068547104829,
-						"originX": 0,
-						"originY": 0,
+						"x": 960.5,
+						"y": 538,
+						"width": 1927,
+						"height": 1091,
+						"originX": 0.5,
+						"originY": 0.5,
 						"color": [
 							1,
 							1,
@@ -57,7 +41,75 @@
 					}
 				},
 				{
-					"type": "line",
+					"type": "btnPlay",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 3,
+					"sid": 520308196570258,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 930,
+						"y": 688,
+						"width": 318,
+						"height": 89,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Sprite3",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 9,
+					"sid": 841827337725484,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 435,
+						"y": 621,
+						"width": 281,
+						"height": 323,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Sprite4",
 					"properties": {
 						"initially-visible": true,
 						"initial-animation": "Animation 1",
@@ -66,7 +118,7 @@
 						"live-preview": false
 					},
 					"uid": 10,
-					"sid": 831099741417147,
+					"sid": 408729237685607,
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
@@ -74,10 +126,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 960,
-						"y": 328,
-						"width": 916.5008847990681,
-						"height": 48,
+						"x": 1409,
+						"y": 684,
+						"width": 285,
+						"height": 329,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -91,41 +143,7 @@
 					}
 				},
 				{
-					"type": "BtnPlayer1",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "Animation 1",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 12,
-					"sid": 556074454084335,
-					"tags": "",
-					"instanceVariables": {},
-					"behaviors": {},
-					"materialSurfaceType": "smooth",
-					"showing": true,
-					"locked": false,
-					"world": {
-						"x": 350,
-						"y": 650,
-						"width": 758,
-						"height": 531,
-						"originX": 0.5,
-						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"z": 0,
-						"angle": 0
-					}
-				},
-				{
-					"type": "BtnPlayer2",
+					"type": "Sprite5",
 					"properties": {
 						"initially-visible": true,
 						"initial-animation": "Animation 1",
@@ -134,18 +152,24 @@
 						"live-preview": false
 					},
 					"uid": 11,
-					"sid": 521672168592719,
+					"sid": 433627470050187,
 					"tags": "",
 					"instanceVariables": {},
-					"behaviors": {},
+					"behaviors": {
+						"Tween": {
+							"properties": {
+								"enabled": true
+							}
+						}
+					},
 					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 757.5,
-						"y": 629,
-						"width": 773,
-						"height": 489,
+						"x": 946,
+						"y": 247,
+						"width": 1000,
+						"height": 330,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -159,27 +183,33 @@
 					}
 				},
 				{
-					"type": "BtnPlayer3",
+					"type": "btnTutorial",
 					"properties": {
 						"initially-visible": true,
-						"initial-animation": "Animation 1",
+						"initial-animation": "Default",
 						"initial-frame": 0,
 						"enable-collisions": true,
 						"live-preview": false
 					},
-					"uid": 13,
-					"sid": 145987729056951,
+					"uid": 240,
+					"sid": 922002952089594,
 					"tags": "",
 					"instanceVariables": {},
-					"behaviors": {},
+					"behaviors": {
+						"Tween": {
+							"properties": {
+								"enabled": true
+							}
+						}
+					},
 					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1170,
-						"y": 650,
-						"width": 758,
-						"height": 531,
+						"x": 927,
+						"y": 568,
+						"width": 300,
+						"height": 83,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -188,41 +218,7 @@
 							1,
 							1
 						],
-						"z": 0,
-						"angle": 0
-					}
-				},
-				{
-					"type": "BtnPlayer4",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "Animation 1",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 14,
-					"sid": 872866475098423,
-					"tags": "",
-					"instanceVariables": {},
-					"behaviors": {},
-					"materialSurfaceType": "smooth",
-					"showing": true,
-					"locked": false,
-					"world": {
-						"x": 1590,
-						"y": 629.5,
-						"width": 303.958,
-						"height": 315.18811881188117,
-						"originX": 0.5,
-						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"z": 0,
+						"z": 2,
 						"angle": 0
 					}
 				}

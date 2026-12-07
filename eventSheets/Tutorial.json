@@ -1,0 +1,32 @@
+{
+	"name": "Tutorial",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 710664720421982,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "btnMenu"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 159141029014809,
+					"parameters": {
+						"layout": "MainMenu"
+					}
+				}
+			],
+			"sid": 743897974466139
+		}
+	],
+	"sid": 784413103453365
+}

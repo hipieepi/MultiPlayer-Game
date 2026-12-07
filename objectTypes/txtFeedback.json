@@ -1,0 +1,10 @@
+{
+	"name": "txtFeedback",
+	"plugin-id": "Text",
+	"sid": 933000000000011,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": []
+}

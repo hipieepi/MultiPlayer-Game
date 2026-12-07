@@ -1,0 +1,18 @@
+{
+	"name": "txtPilihan",
+	"plugin-id": "Text",
+	"sid": 933000000000009,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [
+		{
+			"name": "pilihan",
+			"type": "number",
+			"desc": "Nomor opsi jawaban (1, 2, 3)",
+			"show": true,
+			"sid": 933000000000010
+		}
+	],
+	"behaviorTypes": [],
+	"effectTypes": []
+}

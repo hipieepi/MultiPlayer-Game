@@ -17,11 +17,11 @@
 				{
 					"id": "on-object-clicked",
 					"objectClass": "Mouse",
-					"sid": 697026187262223,
+					"sid": 572848947206865,
 					"parameters": {
 						"mouse-button": "left",
 						"click-type": "clicked",
-						"object-clicked": "BtnPlayer1"
+						"object-clicked": "btnPlay"
 					}
 				}
 			],
@@ -142,6 +142,32 @@
 				}
 			],
 			"sid": 934080742157166
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 492274893836658,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "btnTutorial"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 892845265057323,
+					"parameters": {
+						"layout": "Tutorial"
+					}
+				}
+			],
+			"sid": 788980813281291
 		}
 	],
 	"sid": 401191778188213
