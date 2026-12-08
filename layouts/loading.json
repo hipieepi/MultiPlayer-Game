@@ -9,10 +9,10 @@
 				{
 					"type": "Text",
 					"properties": {
-						"text": "NAMA GAME",
+						"text": "Memory Call Game",
 						"enable-bbcode": true,
 						"font": "LilitaOne-Regular",
-						"size": 110,
+						"size": 100,
 						"line-height": 0,
 						"bold": false,
 						"italic": false,
@@ -22,7 +22,7 @@
 							0.00784313725490196,
 							1
 						],
-						"horizontal-alignment": "left",
+						"horizontal-alignment": "center",
 						"vertical-alignment": "top",
 						"wrapping": "word",
 						"text-direction": "ltr",
@@ -40,9 +40,9 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 536,
+						"x": 360,
 						"y": 114,
-						"width": 849.0522171392696,
+						"width": 1200,
 						"height": 196.6068547104829,
 						"originX": 0,
 						"originY": 0,

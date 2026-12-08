@@ -1,0 +1,278 @@
+{
+	"name": "Global",
+	"events": [
+		{
+			"eventType": "variable",
+			"name": "skorTotal",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "Skor gabungan Level 1 + 2 yang dibawa ke Level 3 (dipakai bersama oleh sheet level 1 dan level 3)",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 933000000000601
+		},
+		{
+			"eventType": "variable",
+			"name": "jeda",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "Status jeda: 0 = main, 1 = jeda, 2 = selesai",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 955000000000015
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 955000000000016
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 955000000000017,
+					"parameters": {
+						"variable": "jeda",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "panelJeda",
+					"sid": 966000000000009,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "btnLanjutJeda",
+					"sid": 955000000000018,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "btnKeluar",
+					"sid": 955000000000019,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				}
+			],
+			"sid": 955000000000020
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 955000000000021,
+					"parameters": {
+						"object": "btnJeda",
+						"type": "start"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 955000000000022,
+					"parameters": {
+						"variable": "jeda",
+						"comparison": 0,
+						"value": "0"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 966000000000010,
+					"parameters": {
+						"audio-file": {
+							"path": "sfx_tombol"
+						},
+						"loop": "not-looping",
+						"volume": "0",
+						"stereo-pan": "0",
+						"tag-optional": "\"\""
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 955000000000023,
+					"parameters": {
+						"variable": "jeda",
+						"value": "1"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "panelJeda",
+					"sid": 966000000000011,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "btnLanjutJeda",
+					"sid": 955000000000024,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "btnKeluar",
+					"sid": 955000000000025,
+					"parameters": {
+						"visibility": "visible"
+					}
+				}
+			],
+			"sid": 955000000000026
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 955000000000027,
+					"parameters": {
+						"object": "btnLanjutJeda",
+						"type": "start"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 955000000000028,
+					"parameters": {
+						"variable": "jeda",
+						"comparison": 0,
+						"value": "1"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 966000000000012,
+					"parameters": {
+						"audio-file": {
+							"path": "sfx_tombol"
+						},
+						"loop": "not-looping",
+						"volume": "0",
+						"stereo-pan": "0",
+						"tag-optional": "\"\""
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 955000000000029,
+					"parameters": {
+						"variable": "jeda",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "panelJeda",
+					"sid": 966000000000013,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "btnLanjutJeda",
+					"sid": 955000000000030,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "btnKeluar",
+					"sid": 955000000000031,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				}
+			],
+			"sid": 955000000000032
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 955000000000033,
+					"parameters": {
+						"object": "btnKeluar",
+						"type": "start"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 955000000000034,
+					"parameters": {
+						"variable": "jeda",
+						"comparison": 0,
+						"value": "1"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 966000000000014,
+					"parameters": {
+						"audio-file": {
+							"path": "sfx_tombol"
+						},
+						"loop": "not-looping",
+						"volume": "0",
+						"stereo-pan": "0",
+						"tag-optional": "\"\""
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 955000000000035,
+					"parameters": {
+						"variable": "jeda",
+						"value": "0"
+					}
+				},
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 955000000000036,
+					"parameters": {
+						"layout": "MainMenu"
+					}
+				}
+			],
+			"sid": 955000000000037
+		}
+	],
+	"sid": 933000000000600
+}

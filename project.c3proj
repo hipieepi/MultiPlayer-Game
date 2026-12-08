@@ -1,351 +1,351 @@
 {
-    "projectFormatVersion":  1,
-    "savedWithRelease":  50604,
-    "name":  "Game_MultiPlayer",
-    "runtime":  "c3",
-    "useWorker":  "auto",
-    "bundleAddons":  false,
-    "usedAddons":  [
-                       {
-                           "type":  "plugin",
-                           "id":  "Button",
-                           "name":  "Button",
-                           "author":  "Scirra",
-                           "bundled":  false
-                       },
-                       {
-                           "type":  "plugin",
-                           "id":  "Mouse",
-                           "name":  "Mouse",
-                           "author":  "Scirra",
-                           "bundled":  false
-                       },
-                       {
-                           "type":  "plugin",
-                           "id":  "Sprite",
-                           "name":  "Sprite",
-                           "author":  "Scirra",
-                           "bundled":  false
-                       },
-                       {
-                           "type":  "plugin",
-                           "id":  "Text",
-                           "name":  "Text",
-                           "author":  "Scirra",
-                           "bundled":  false
-                       },
-                       {
-                           "type":  "plugin",
-                           "id":  "Touch",
-                           "name":  "Touch",
-                           "author":  "Scirra",
-                           "bundled":  false
-                       },
-                       {
-                           "type":  "behavior",
-                           "id":  "Tween",
-                           "name":  "Tween",
-                           "author":  "Scirra",
-                           "bundled":  false
-                       }
-                   ],
-    "uniqueId":  "ndvy5chlj28",
-    "objectTypes":  {
-                        "items":  [
-                                      "Barbg",
-                                      "BtnPlayer1",
-                                      "BtnPlayer2",
-                                      "BtnPlayer3",
-                                      "BtnPlayer4",
-                                      "Button",
-                                      "LogoGame",
-                                      "Mouse",
-                                      "Text",
-                                      "Touch",
-                                      "TxtPercent",
-                                      "badgeLevel",
-                                      "badgePasangan",
-                                      "badgeSkor",
-                                      "badgeWaktu",
-                                      "barrFill",
-                                      "btnLanjut",
-                                      "btnMainLagi",
-                                      "btnMenu",
-                                      "desktop_game_background",
-                                      "kartu",
-                                      "line",
-                                      "panelKalah",
-                                      "panelMenang",
-                                      "spawnKartu",
-                                      "txtHasil",
-                                      "txtInfo",
-                                      "txtPasangan",
-                                      "txtSkor",
-                                      "txtWaktu",
-                                      "btnTutorial",
-                                      "panelTutorial",
-                                      "Sprite",
-                                      "btnPlay",
-                                      "Sprite3",
-                                      "Sprite4",
-                                      "Sprite5",
-                                      "btnPilihan",
-                                      "btnUlangi",
-                                      "panelPertanyaan",
-                                      "txtFeedback",
-                                      "txtPertanyaan",
-                                      "txtPilihan"
-                                  ],
-                        "subfolders":  [
-
-                                       ]
-                    },
-    "functionsName":  "Functions",
-    "autosaveData":  null,
-    "containers":  [
-
-                   ],
-    "families":  {
-                     "items":  [
-
-                               ],
-                     "subfolders":  [
-
-                                    ]
-                 },
-    "layouts":  {
-                    "items":  [
-                                  "loading",
-                                  "MainMenu",
-                                  "level 1",
-                                  "level 2",
-                                  "level 3",
-                                  "Tutorial"
-                              ],
-                    "subfolders":  [
-
-                                   ]
-                },
-    "eventSheets":  {
-                        "items":  [
-                                      "3Player",
-                                      "MainMenu",
-                                      "level 1",
-                                      "Tutorial",
-                                      "level 3"
-                                  ],
-                        "subfolders":  [
-
-                                       ]
-                    },
-    "rootFileFolders":  {
-                            "script":  {
-                                           "items":  [
-
-                                                     ],
-                                           "subfolders":  [
-
-                                                          ]
-                                       },
-                            "sound":  {
-                                          "items":  [
-
-                                                    ],
-                                          "subfolders":  [
-
-                                                         ]
-                                      },
-                            "music":  {
-                                          "items":  [
-
-                                                    ],
-                                          "subfolders":  [
-
-                                                         ]
-                                      },
-                            "video":  {
-                                          "items":  [
-
-                                                    ],
-                                          "subfolders":  [
-
-                                                         ]
-                                      },
-                            "font":  {
-                                         "items":  [
-                                                       {
-                                                           "name":  "LilitaOne-Regular.ttf",
-                                                           "type":  "application/font-sfnt",
-                                                           "sid":  100535715650836,
-                                                           "file-info":  {
-                                                                             "purpose":  "none"
-                                                                         }
-                                                       }
-                                                   ],
-                                         "subfolders":  [
-
-                                                        ]
-                                     },
-                            "icon":  {
-                                         "items":  [
-                                                       {
-                                                           "name":  "icon-16.png",
-                                                           "type":  "image/png",
-                                                           "sid":  890938433354131,
-                                                           "icon-info":  {
-                                                                             "purpose":  "app-icon"
-                                                                         }
-                                                       },
-                                                       {
-                                                           "name":  "icon-32.png",
-                                                           "type":  "image/png",
-                                                           "sid":  464162970328209,
-                                                           "icon-info":  {
-                                                                             "purpose":  "app-icon"
-                                                                         }
-                                                       },
-                                                       {
-                                                           "name":  "icon-64.png",
-                                                           "type":  "image/png",
-                                                           "sid":  104135429185129,
-                                                           "icon-info":  {
-                                                                             "purpose":  "app-icon"
-                                                                         }
-                                                       },
-                                                       {
-                                                           "name":  "icon-128.png",
-                                                           "type":  "image/png",
-                                                           "sid":  333519806478771,
-                                                           "icon-info":  {
-                                                                             "purpose":  "app-icon"
-                                                                         }
-                                                       },
-                                                       {
-                                                           "name":  "icon-256.png",
-                                                           "type":  "image/png",
-                                                           "sid":  270814345232678,
-                                                           "icon-info":  {
-                                                                             "purpose":  "app-icon"
-                                                                         }
-                                                       },
-                                                       {
-                                                           "name":  "icon-512.png",
-                                                           "type":  "image/png",
-                                                           "sid":  573211361288965,
-                                                           "icon-info":  {
-                                                                             "purpose":  "app-icon"
-                                                                         }
-                                                       },
-                                                       {
-                                                           "name":  "loading-logo.png",
-                                                           "type":  "image/png",
-                                                           "sid":  971458040983260,
-                                                           "icon-info":  {
-                                                                             "purpose":  "loading-logo"
-                                                                         }
-                                                       }
-                                                   ],
-                                         "subfolders":  [
-
-                                                        ]
-                                     },
-                            "general":  {
-                                            "items":  [
-
-                                                      ],
-                                            "subfolders":  [
-
-                                                           ]
-                                        }
-                        },
-    "timelines":  {
-                      "items":  [
-                                    "Timeline 1"
-                                ],
-                      "subfolders":  [
-                                         {
-                                             "items":  [
-
-                                                       ],
-                                             "subfolders":  [
-
-                                                            ]
-                                         }
-                                     ]
-                  },
-    "flowcharts":  {
-                       "items":  [
-                                     "Flowchart 1"
-                                 ],
-                       "subfolders":  [
-
-                                      ]
-                   },
-    "models3d":  {
-                     "items":  [
-
-                               ],
-                     "subfolders":  [
-
-                                    ]
-                 },
-    "properties":  {
-                       "description":  "",
-                       "version":  "1.0.0.0",
-                       "autoIncrementVersion":  false,
-                       "author":  "",
-                       "authorEmail":  "",
-                       "authorWebsite":  "",
-                       "appId":  "",
-                       "saveLLMContextFile":  true,
-                       "pixelRounding":  false,
-                       "fov":  0.7853981633974483,
-                       "useLoaderLayout":  true,
-                       "fullscreenMode":  "letterbox-scale",
-                       "fullscreenQuality":  "high",
-                       "viewportFit":  "auto",
-                       "backgroundColor":  [
-                                               0,
-                                               0,
-                                               0,
-                                               0
-                                           ],
-                       "splashColor":  [
-                                           1,
-                                           1,
-                                           1,
-                                           0
-                                       ],
-                       "useThemeColor":  false,
-                       "themeColor":  [
-                                          1,
-                                          1,
-                                          1,
-                                          0
-                                      ],
-                       "orientations":  "portrait",
-                       "webgpu":  "auto",
-                       "multitexturing":  "auto",
-                       "gpuPreference":  "high-performance",
-                       "framerateMode":  "vsync",
-                       "fixedFramerate":  30,
-                       "sampling":  "trilinear",
-                       "downscaling":  "medium",
-                       "renderingMode":  "auto",
-                       "anisotropicFiltering":  "auto",
-                       "zNear":  10,
-                       "zFar":  100000,
-                       "maxSpriteSheetSize":  2048,
-                       "loaderStyle":  "splash",
-                       "preloadSounds":  true,
-                       "uidAllocationMode":  "increment",
-                       "zAxisScale":  "regular",
-                       "cordovaiOSScheme":  "app",
-                       "cordovaAndroidScheme":  "https",
-                       "exportFileStructure":  "folders",
-                       "scriptsType":  "module"
-                   },
-    "viewportWidth":  1920,
-    "viewportHeight":  1080,
-    "firstLayout":  "loading"
+	"projectFormatVersion": 1,
+	"savedWithRelease": 50604,
+	"name": "Game_MultiPlayer",
+	"runtime": "c3",
+	"useWorker": "auto",
+	"bundleAddons": false,
+	"usedAddons": [
+		{
+			"type": "plugin",
+			"id": "Audio",
+			"name": "Audio",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Button",
+			"name": "Button",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Mouse",
+			"name": "Mouse",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Sprite",
+			"name": "Sprite",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Text",
+			"name": "Text",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Touch",
+			"name": "Touch",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Tween",
+			"name": "Tween",
+			"author": "Scirra",
+			"bundled": false
+		}
+	],
+	"uniqueId": "ndvy5chlj28",
+	"objectTypes": {
+		"items": [
+			"Barbg",
+			"BtnPlayer1",
+			"BtnPlayer2",
+			"BtnPlayer3",
+			"BtnPlayer4",
+			"Button",
+			"LogoGame",
+			"Mouse",
+			"Text",
+			"Touch",
+			"TxtPercent",
+			"badgeLevel",
+			"badgePasangan",
+			"badgeSkor",
+			"badgeWaktu",
+			"barrFill",
+			"btnLanjut",
+			"btnMainLagi",
+			"btnMenu",
+			"desktop_game_background",
+			"kartu",
+			"line",
+			"panelKalah",
+			"panelMenang",
+			"spawnKartu",
+			"txtHasil",
+			"txtInfo",
+			"txtPasangan",
+			"txtSkor",
+			"txtWaktu",
+			"btnTutorial",
+			"panelTutorial",
+			"Sprite",
+			"btnPlay",
+			"Sprite3",
+			"Sprite4",
+			"Sprite5",
+			"btnPilihan",
+			"btnUlangi",
+			"panelPertanyaan",
+			"txtFeedback",
+			"txtPertanyaan",
+			"txtPilihan",
+			"btnJeda",
+			"btnLanjutJeda",
+			"btnKeluar",
+			"Audio",
+			"panelJeda"
+		],
+		"subfolders": []
+	},
+	"functionsName": "Functions",
+	"autosaveData": null,
+	"containers": [],
+	"families": {
+		"items": [],
+		"subfolders": []
+	},
+	"layouts": {
+		"items": [
+			"loading",
+			"MainMenu",
+			"level 1",
+			"level 2",
+			"level 3",
+			"Tutorial"
+		],
+		"subfolders": []
+	},
+	"eventSheets": {
+		"items": [
+			"3Player",
+			"MainMenu",
+			"level 1",
+			"Tutorial",
+			"level 3",
+			"Global"
+		],
+		"subfolders": []
+	},
+	"rootFileFolders": {
+		"script": {
+			"items": [],
+			"subfolders": []
+		},
+		"sound": {
+			"items": [
+				{
+					"name": "sfx_tombol.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 966000000000004,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "sfx_kartu.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 966000000000005,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "sfx_menang.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 977000000000000,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "sfx_kalah.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 977000000000001,
+					"file-info": {
+						"purpose": "none"
+					}
+				}
+			],
+			"subfolders": []
+		},
+		"music": {
+			"items": [],
+			"subfolders": []
+		},
+		"video": {
+			"items": [],
+			"subfolders": []
+		},
+		"font": {
+			"items": [
+				{
+					"name": "LilitaOne-Regular.ttf",
+					"type": "application/font-sfnt",
+					"sid": 100535715650836,
+					"file-info": {
+						"purpose": "none"
+					}
+				}
+			],
+			"subfolders": []
+		},
+		"icon": {
+			"items": [
+				{
+					"name": "icon-16.png",
+					"type": "image/png",
+					"sid": 890938433354131,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-32.png",
+					"type": "image/png",
+					"sid": 464162970328209,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-64.png",
+					"type": "image/png",
+					"sid": 104135429185129,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-128.png",
+					"type": "image/png",
+					"sid": 333519806478771,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-256.png",
+					"type": "image/png",
+					"sid": 270814345232678,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-512.png",
+					"type": "image/png",
+					"sid": 573211361288965,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "loading-logo.png",
+					"type": "image/png",
+					"sid": 971458040983260,
+					"icon-info": {
+						"purpose": "loading-logo"
+					}
+				}
+			],
+			"subfolders": []
+		},
+		"general": {
+			"items": [],
+			"subfolders": []
+		}
+	},
+	"timelines": {
+		"items": [
+			"Timeline 1"
+		],
+		"subfolders": [
+			{
+				"items": [],
+				"subfolders": []
+			}
+		]
+	},
+	"flowcharts": {
+		"items": [
+			"Flowchart 1"
+		],
+		"subfolders": []
+	},
+	"models3d": {
+		"items": [],
+		"subfolders": []
+	},
+	"properties": {
+		"description": "",
+		"version": "1.0.0.0",
+		"autoIncrementVersion": false,
+		"author": "",
+		"authorEmail": "",
+		"authorWebsite": "",
+		"appId": "",
+		"saveLLMContextFile": true,
+		"pixelRounding": false,
+		"fov": 0.7853981633974483,
+		"useLoaderLayout": true,
+		"fullscreenMode": "letterbox-scale",
+		"fullscreenQuality": "high",
+		"viewportFit": "auto",
+		"backgroundColor": [
+			0,
+			0,
+			0,
+			0
+		],
+		"splashColor": [
+			1,
+			1,
+			1,
+			0
+		],
+		"useThemeColor": false,
+		"themeColor": [
+			1,
+			1,
+			1,
+			0
+		],
+		"orientations": "portrait",
+		"webgpu": "auto",
+		"multitexturing": "auto",
+		"gpuPreference": "high-performance",
+		"framerateMode": "vsync",
+		"fixedFramerate": 30,
+		"sampling": "trilinear",
+		"downscaling": "medium",
+		"renderingMode": "auto",
+		"anisotropicFiltering": "auto",
+		"zNear": 10,
+		"zFar": 100000,
+		"maxSpriteSheetSize": 2048,
+		"loaderStyle": "splash",
+		"preloadSounds": true,
+		"uidAllocationMode": "increment",
+		"zAxisScale": "regular",
+		"cordovaiOSScheme": "app",
+		"cordovaAndroidScheme": "https",
+		"exportFileStructure": "folders",
+		"scriptsType": "module"
+	},
+	"viewportWidth": 1920,
+	"viewportHeight": 1080,
+	"firstLayout": "loading"
 }
