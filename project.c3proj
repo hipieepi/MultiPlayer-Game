@@ -141,7 +141,16 @@
 	},
 	"rootFileFolders": {
 		"script": {
-			"items": [],
+			"items": [
+				{
+					"name": "main.js",
+					"type": "application/javascript",
+					"sid": 991000000000001,
+					"script-info": {
+						"purpose": "none"
+					}
+				}
+			],
 			"subfolders": []
 		},
 		"sound": {
@@ -306,10 +315,10 @@
 		"fullscreenQuality": "high",
 		"viewportFit": "auto",
 		"backgroundColor": [
-			0,
-			0,
-			0,
-			0
+			1,
+			1,
+			1,
+			1
 		],
 		"splashColor": [
 			1,
@@ -324,7 +333,7 @@
 			1,
 			0
 		],
-		"orientations": "portrait",
+		"orientations": "any",
 		"webgpu": "auto",
 		"multitexturing": "auto",
 		"gpuPreference": "high-performance",

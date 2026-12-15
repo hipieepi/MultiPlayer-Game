@@ -15,13 +15,12 @@
 			"eventType": "block",
 			"conditions": [
 				{
-					"id": "on-object-clicked",
-					"objectClass": "Mouse",
+					"id": "on-touched-object",
+					"objectClass": "Touch",
 					"sid": 988000000000002,
 					"parameters": {
-						"mouse-button": "left",
-						"click-type": "clicked",
-						"object-clicked": "btnPlay"
+						"object": "btnPlay",
+						"type": "start"
 					}
 				}
 			],
@@ -64,13 +63,12 @@
 			"eventType": "block",
 			"conditions": [
 				{
-					"id": "on-object-clicked",
-					"objectClass": "Mouse",
+					"id": "on-touched-object",
+					"objectClass": "Touch",
 					"sid": 988000000000007,
 					"parameters": {
-						"mouse-button": "left",
-						"click-type": "clicked",
-						"object-clicked": "btnTutorial"
+						"object": "btnTutorial",
+						"type": "start"
 					}
 				}
 			],
