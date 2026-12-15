@@ -2105,9 +2105,14 @@
 	"height": 1080,
 	"unboundedScrolling": false,
 	"sampling": "auto",
-	"ambientLight": 0.03,
+	"ambientLight": [
+		0.03,
+		0.03,
+		0.03,
+		0
+	],
 	"vpX": 0.5,
 	"vpY": 0.5,
 	"projection": "perspective",
-	"eventSheet": "level 3"
+	"eventSheet": "level 1"
 }

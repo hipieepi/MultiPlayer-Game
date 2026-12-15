@@ -25,52 +25,6 @@
 			"eventType": "block",
 			"conditions": [
 				{
-					"id": "on-start-of-layout",
-					"objectClass": "System",
-					"sid": 955000000000016
-				}
-			],
-			"actions": [
-				{
-					"id": "set-eventvar-value",
-					"objectClass": "System",
-					"sid": 955000000000017,
-					"parameters": {
-						"variable": "jeda",
-						"value": "0"
-					}
-				},
-				{
-					"id": "set-visible",
-					"objectClass": "panelJeda",
-					"sid": 966000000000009,
-					"parameters": {
-						"visibility": "invisible"
-					}
-				},
-				{
-					"id": "set-visible",
-					"objectClass": "btnLanjutJeda",
-					"sid": 955000000000018,
-					"parameters": {
-						"visibility": "invisible"
-					}
-				},
-				{
-					"id": "set-visible",
-					"objectClass": "btnKeluar",
-					"sid": 955000000000019,
-					"parameters": {
-						"visibility": "invisible"
-					}
-				}
-			],
-			"sid": 955000000000020
-		},
-		{
-			"eventType": "block",
-			"conditions": [
-				{
 					"id": "on-touched-object",
 					"objectClass": "Touch",
 					"sid": 955000000000021,
